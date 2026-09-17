@@ -5,7 +5,7 @@ pubDate: 2026-09-14
 heroImage: ../../assets/blog-third-party-privacy-leak.png
 author: Miro Remias
 draft: false
-unlisted: true
+unlisted: false
 tags:
   - bitcoin
   - privacy
